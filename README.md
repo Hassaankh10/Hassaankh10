@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Muhammad%20Hassaan%20Khan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20%7C%20Linux%20%26%20Infrastructure%20Enthusiast%20%7C%20Security%20Researcher&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=200&section=header&text=Muhammad%20Hassaan%20Khan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20%7C%20Linux%20%26%20Infrastructure%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
 
 <br/>
 
@@ -94,12 +94,12 @@ interests:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hassaankh10&show_icons=true&theme=tokyonight&border_radius=10&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=hassaankh10&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" width="49%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=hassaankh10&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="49%" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassaankh10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" width="45%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassaankh10&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8" width="45%" />
 
 <br/><br/>
 
@@ -121,4 +121,4 @@ interests:
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,100:0f0c29&height=120&section=footer" width="100%" />
