@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=200&section=header&text=Muhammad%20Hassaan%20Khan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20%7C%20Linux%20%26%20Infrastructure%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
+# Muhammad Hassaan Khan
+
+### CS Student | Linux & Cloud
 
 <br/>
 
@@ -90,23 +92,6 @@ interests:
 
 ---
 
-## ◈ GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=hassaankh10&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hassaankh10&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="49%" />
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassaankh10&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8" width="45%" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hassaankh10&bg_color=0D1117&color=A78BFA&line=7C3AED&point=A78BFA&area=true&hide_border=true" width="98%" />
-
-</div>
-
 ---
 
 ## ◈ Let's Connect
@@ -115,10 +100,5 @@ interests:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hassaan)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.hassaan10.mh10@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hassaankh10)
 
 </div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,100:0f0c29&height=120&section=footer" width="100%" />
